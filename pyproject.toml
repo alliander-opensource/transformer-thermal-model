@@ -34,6 +34,7 @@ dev = [
 ]
 docs = [
     "mkdocs>=1.6.1,<2",
+    "mkdocstrings>=1.0.7,<2",
     "mkdocstrings-python>=2.0.4,<3",
     "mkdocs-exclude==1.0.0",
     "mkdocs-material>=9.7.6,<10",
