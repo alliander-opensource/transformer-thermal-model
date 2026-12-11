@@ -47,6 +47,7 @@ docs = [
 
 [tool.uv]
 exclude-newer = "7 days"
+preview-features = ["proxy-index"]
 
 [tool.uv.build-backend]
 module-name = "transformer_thermal_model"
