@@ -135,21 +135,6 @@ class Model:
                 "The InitialLoad is not made for a ThreeWindingTransformers, use InitialThreeWindingLoad instead."
             )
 
-    def _get_time_step(self) -> np.ndarray:
-        """Get the time step between the data points in minutes.
-
-        Returns:
-            np.ndarray: The time step between the data points in minutes.
-
-        """
-        time_deltas = (
-            np.diff(self.data.datetime_index, prepend=self.data.datetime_index[0])
-            .astype("timedelta64[s]")
-            .astype(float)
-            / 60
-        )
-        return time_deltas
-
     def _get_internal_temp(self) -> np.ndarray:
         """Get the internal temperature of the environment where the transformer is located.
 
