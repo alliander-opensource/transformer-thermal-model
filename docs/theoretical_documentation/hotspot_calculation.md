@@ -13,22 +13,22 @@ limits](temperature_limits.md)) and derives the hot-spot factor from the
 steady-state temperature conditions associated with nominal load.
 
 At nominal loading, the hot-spot temperature rise can be expressed as:
-
-Δθ_h = Δθ_or + H · g_r
+$$
+\Delta\theta_{h} = Δθ_{or} + H · g_{r}
+$$
 
 where:
 
-- Δθ_h is the hot-spot temperature rise above ambient temperature [K]
-- Δθ_or is the rated top-oil temperature rise above ambient temperature [K]
+- \(\Delta\theta_{h}\) is the hot-spot temperature rise above ambient temperature [K]
+- \(\Delta\theta_{or}\) is the rated top-oil temperature rise above ambient temperature [K]
 - H is the hot-spot factor [-]
-- g_r is the rated winding-to-oil gradient [K]
+- \(g_{r}\) is the rated winding-to-oil gradient [K]
 
 Assuming that the hot-spot temperature rise reaches a specified steady-state
-
-limit Δθ_h,lim, the hot-spot factor can be calculated as:
-
-H = (Δθ_h,lim - Δθ_or) / g_r
-
+limit \(\Delta\theta_{h,lim}\), the hot-spot factor can be calculated as:
+$$
+H = \frac{(\Delta\theta_{h,lim} - \Delta\theta_{or})}{g_{r}}
+$$
 The calculated hot-spot factor represents the value required to reach the
 specified steady-state hot-spot temperature rise limit at nominal load.
 
@@ -36,9 +36,9 @@ According to IEC 60076-7, a hot-spot temperature rise limit of 78 K can be used
 for transformers with normal Kraft insulation paper. For transformers with
 thermally upgraded paper, a value of 90 K can be used. For normal Kraft paper,
 the equation therefore becomes:
-
-H = (78 K - Δθ_or) / g_r
-
+$$
+H = \frac{(78 K - \Delta\theta_{or})}{g_{r}}
+$$
 The resulting hot-spot factor is then clipped between the values 1.1 and 1.3
 as these are considered realistic values
 for the hot-spot factor. Note that it is also possible to choose other values
