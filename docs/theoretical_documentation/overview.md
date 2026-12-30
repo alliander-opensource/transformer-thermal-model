@@ -13,6 +13,7 @@ On the following pages more information can be found:
 - [Model description](model_description.md): introduction to the thermal modelling of transformers and the equations
 used in the package.
 - [Thermal limits](temperature_limits.md): definitions of thermal limits as prescribed by the loading guide.
+- [Paper aging](paper_aging.md): calculation of paper aging from the hot-spot temperature.
 - [Model input](../get_started/model_input.md): Detailed descriptions of all the transformer specifications needed for thermal
 modelling.
 - [Hot-spot factor calculation](hotspot_calculation.md): method for determining the hot-spot factor when unknown.

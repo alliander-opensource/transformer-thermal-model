@@ -43,6 +43,7 @@ docs = [
     "nbconvert>=7.16.6,<8",
     "jupyter-core>=5.8.1,<6",
     "ipykernel>=6.29.5,<8",
+    "mkdocstrings>=1.0.7,<2",
 ]
 
 [tool.uv]

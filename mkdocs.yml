@@ -71,6 +71,7 @@ nav:
     - Transformer definition: theoretical_documentation/transformer_definition.md
     - Model description: theoretical_documentation/model_description.md
     - Thermal limits: theoretical_documentation/temperature_limits.md
+    - Paper aging: theoretical_documentation/paper_aging.md
     - Hot-spot factor calculation: theoretical_documentation/hotspot_calculation.md
     - Potential model improvements: theoretical_documentation/model_improvements.md
     - ONAN ONAF switch modelling: theoretical_documentation/ONAN_ONAF_modelling.md
